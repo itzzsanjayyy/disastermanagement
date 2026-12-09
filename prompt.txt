@@ -1,0 +1,10 @@
+act as a fullstackdeveoper doing front end and backend project based on autonomous emergency
+response & supply  chain logistics swarn . create like multiagent awarn architecture with
+topics of hazards & telemetry sentinel agent with role of ingests live weather apis ,crowded source sos 
+reports and vehicle Gps temetary.
+output should be continuously updates a dynamic hazard risk polugon layerand broad casts ROUTE_INVALIDATED 
+events
+with recommendation of agent orchestaration ,spatial routing,realtime streaming,external data 
+feeds,frontend command UI
+with impact of chaos injection simulator in mhy dashboard like live disaterslider/trigger button
+,explainable swarm decisions,mjulti modal handsoff and do it by creating a app
